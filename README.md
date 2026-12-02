@@ -27,6 +27,8 @@ I'm currently strengthening my foundations in Python, web technologies, and soft
 ### 1. Personal Portfolio Website
 Created a personal portfolio website using HTML and advanced CSS.
 
+🔗 [View Personal Portfolio Website](https://github.com/priyanshisorout/Web-dev-1-assignments/tree/main/Personal%20Portfolio)
+
 ### 2. Student Attendance Management System
 A Python-based student attendance project currently in development.
 
